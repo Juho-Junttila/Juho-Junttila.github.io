@@ -16,7 +16,7 @@ fi_url: /fi/
   </div>
   <div style="flex:1 1 320px;padding-top:4px;">
     <p style="font-size:16px;line-height:1.78;color:oklch(44% 0.01 75);margin-bottom:10px;max-width:440px;font-style:italic;overflow-wrap:break-word;">Welcome to my personal webpage!</p>
-    <p style="font-size:15.5px;line-height:1.78;color:oklch(44% 0.01 75);margin-bottom:14px;max-width:440px;overflow-wrap:break-word;">I'm a PhD student at the University of Helsinki. My primary research interests are in labor economics, focusing on the economics of education. I also work on tax compliance.</p>
+    <p style="font-size:15.5px;line-height:1.78;color:oklch(44% 0.01 75);margin-bottom:14px;max-width:440px;overflow-wrap:break-word;">I'm a PhD student at the University of Helsinki. My research examines how public policy shapes educational outcomes and firm behavior. I'm currently focused on the role firms play in vocational education, particularly through workplace training and skill development.</p>
     <p style="font-size:14.5px;line-height:1.74;color:oklch(62% 0.01 75);margin-bottom:28px;max-width:440px;overflow-wrap:break-word;">My research is part of the Education for the Future Flagship (EDUCA) and I am affiliated with Finnish Centre of Excellence in Tax Systems Research (FIT).</p>
     <div style="display:flex;gap:20px;flex-wrap:wrap;">
       <a href="https://bsky.app/profile/juhojunttila.bsky.social" target="_blank" rel="noopener" style="font-size:13px;color:oklch(52% 0.13 198);font-weight:500;letter-spacing:0.02em;text-decoration:none;border-bottom:1px solid rgba(42,143,168,0.27);padding-bottom:1px;">Bluesky</a>
