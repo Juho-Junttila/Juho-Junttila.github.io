@@ -90,6 +90,15 @@ fi_url: /fi/publications/
   border-bottom: none !important;
 }
 
+.papers-heading-next {
+  margin-top: 56px;
+}
+
+.paper-venue {
+  font-size: 13px;
+  color: oklch(44% 0.01 75);
+}
+
 .abstract-toggle {
   font-size: 12.5px;
   color: oklch(62% 0.01 75);
@@ -130,7 +139,7 @@ fi_url: /fi/publications/
 }
 </style>
 
-<h1 class="papers-heading">Working Papers</h1>
+<h1 class="papers-heading">Publications</h1>
 
 <div class="paper-block">
   <div class="paper-title" onclick="toggleAbstract('RCM', this)">
@@ -138,10 +147,10 @@ fi_url: /fi/publications/
   </div>
   <div class="paper-authors">
     with <a href="https://sites.google.com/view/aliisakoivisto" target="_blank" rel="noopener">Aliisa Koivisto</a> and <a href="https://www.annikanivala.com/" target="_blank" rel="noopener">Annika Nivala</a>
-  <div class="paper-authors">
-  (Accepted at Journal of Public Economics)
   </div>
   <div class="paper-links">
+    <span class="paper-venue"><em>Journal of Public Economics</em>, Volume 264, 2026</span>
+    <a href="https://doi.org/10.1016/j.jpubeco.2026.105831" target="_blank" rel="noopener">Paper</a>
     <a href="https://verotutkimus.fi/verotutkimus/wp-content/uploads/2026/02/FIT-WP43-Junttila-Koivisto-Nivala-090226.pdf" target="_blank" rel="noopener">Working Paper</a>
   </div>
   <button class="abstract-toggle" onclick="toggleAbstract('RCM', this.previousElementSibling.previousElementSibling.previousElementSibling)">
@@ -152,7 +161,7 @@ fi_url: /fi/publications/
   </div>
 </div>
 
-<hr class="paper-divider">
+<h1 class="papers-heading papers-heading-next">Working Papers</h1>
 
 <div class="paper-block">
   <div class="paper-title" onclick="toggleAbstract('CSL', this)">

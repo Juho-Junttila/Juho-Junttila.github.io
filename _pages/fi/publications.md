@@ -90,6 +90,15 @@ en_url: /publications/
   border-bottom: none !important;
 }
 
+.papers-heading-next {
+  margin-top: 56px;
+}
+
+.paper-venue {
+  font-size: 13px;
+  color: oklch(44% 0.01 75);
+}
+
 .abstract-toggle {
   font-size: 12.5px;
   color: oklch(62% 0.01 75);
@@ -130,7 +139,7 @@ en_url: /publications/
 }
 </style>
 
-<h1 class="papers-heading">Työpapereita</h1>
+<h1 class="papers-heading">Julkaisut</h1>
 
 <div class="paper-block">
   <div class="paper-title" onclick="toggleAbstract('RCM', this)">
@@ -140,6 +149,8 @@ en_url: /publications/
     with <a href="https://sites.google.com/view/aliisakoivisto" target="_blank" rel="noopener">Aliisa Koivisto</a> and <a href="https://www.annikanivala.com/" target="_blank" rel="noopener">Annika Nivala</a>
   </div>
   <div class="paper-links">
+    <span class="paper-venue"><em>Journal of Public Economics</em>, vuosikerta 264, 2026</span>
+    <a href="https://doi.org/10.1016/j.jpubeco.2026.105831" target="_blank" rel="noopener">Artikkeli (englanniksi)</a>
     <a href="https://verotutkimus.fi/verotutkimus/wp-content/uploads/2026/02/FIT-WP43-Junttila-Koivisto-Nivala-090226.pdf" target="_blank" rel="noopener">Työpaperi (englanniksi)</a>
   </div>
   <button class="abstract-toggle" onclick="toggleAbstract('RCM', this.previousElementSibling.previousElementSibling.previousElementSibling)">
@@ -150,7 +161,7 @@ en_url: /publications/
   </div>
 </div>
 
-<hr class="paper-divider">
+<h1 class="papers-heading papers-heading-next">Työpapereita</h1>
 
 <div class="paper-block">
   <div class="paper-title" onclick="toggleAbstract('CSL', this)">
