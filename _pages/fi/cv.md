@@ -88,7 +88,7 @@ en_url: /cv/
 </style>
 
 <div class="cv-container">
-  <div class="cv-sub">Last updated 31.1.2026</div>
+  <div class="cv-sub">Last updated 15.12.2026</div>
   <h1 class="cv-heading">Ansioluettelo</h1>
   <div class="cv-buttons">
     <a href="/files/CV.pdf" download class="cv-btn-primary">
