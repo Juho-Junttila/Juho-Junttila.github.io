@@ -12,7 +12,8 @@ fi_url: /fi/
 
 <div style="display:flex;gap:clamp(32px,5vw,56px);align-items:flex-start;flex-wrap:wrap;">
   <div style="flex-shrink:0;width:clamp(160px,22vw,210px);">
-    <img src="/images/IMG_6490%202.JPG" alt="Juho Junttila" style="width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center;border-radius:1px;display:block;box-shadow:0 2px 20px rgba(0,0,0,0.09);">
+    <img src="/images/juho-junttila.webp" alt="Juho Junttila" style="width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center;border-radius:1px;display:block;box-shadow:0 2px 20px rgba(0,0,0,0.09);">
+    <div style="font-size:11.5px;color:oklch(62% 0.01 75);margin-top:8px;letter-spacing:0.02em;">Photo: <a href="https://annukkapakarinen.com/" target="_blank" rel="noopener" style="color:oklch(52% 0.13 198);text-decoration:none;">Annukka Pakarinen</a></div>
   </div>
   <div style="flex:1 1 320px;padding-top:4px;">
     <p style="font-size:16px;line-height:1.78;color:oklch(44% 0.01 75);margin-bottom:10px;max-width:440px;font-style:italic;overflow-wrap:break-word;">Welcome to my personal webpage!</p>
